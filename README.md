@@ -1,4 +1,12 @@
-# 🧠 Faraz Nexus — AI Super Platform
+# 🧠 Faraz Nexus-AI Super Platform
+<img width="959" height="437" alt="p1" src="https://github.com/user-attachments/assets/b64dd978-5eed-44d6-9458-a0dbae4baeec" />
+<img width="925" height="403" alt="p2" src="https://github.com/user-attachments/assets/4efaf306-0667-40ba-afe6-8529c37dbf50" />
+<img width="959" height="440" alt="p3" src="https://github.com/user-attachments/assets/239e539f-aad9-4404-b24a-26c2de040082" />
+<img width="960" height="446" alt="p4" src="https://github.com/user-attachments/assets/8550adfa-013c-407a-8c24-52509613c583" />
+
+
+
+
 
 > Your entire life, one AI platform. Free forever.
 
@@ -193,7 +201,7 @@ Switch language in the navbar or per-module language selector.
 
 ## 📸 Built By
 
-**AIVONEX AI** — Bahawalpur, Pakistan  
+**FARAZE** — Bahawalpur, Pakistan  
 Building AI tools that empower every human, free forever.
 
 ---
