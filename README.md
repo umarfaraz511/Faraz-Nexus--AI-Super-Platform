@@ -1,4 +1,9 @@
 # 🧠 Faraz Nexus-AI Super Platform
+
+## 🎥 Project Demo
+https://github.com/user-attachments/assets/416c7236-6f9d-47cd-89b5-7618490d17da
+
+
 <img width="959" height="437" alt="p1" src="https://github.com/user-attachments/assets/b64dd978-5eed-44d6-9458-a0dbae4baeec" />
 <img width="925" height="403" alt="p2" src="https://github.com/user-attachments/assets/4efaf306-0667-40ba-afe6-8529c37dbf50" />
 <img width="959" height="440" alt="p3" src="https://github.com/user-attachments/assets/239e539f-aad9-4404-b24a-26c2de040082" />
